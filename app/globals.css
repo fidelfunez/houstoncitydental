@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #F9F7F4;
+  --foreground: #1A1A2E;
+  --primary: #1E66B4;
+  --accent: #71B442;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #1A1A2E;
+  background: #F9F7F4;
+}
